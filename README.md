@@ -1,3 +1,3 @@
 # Bento — Creative Studio
 
-Interactive credentials deck. Live at https://vladob628-debug.github.io/bento-deck/
+Interactive credentials deck. Live at https://deck.bento-creative.com/
