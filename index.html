@@ -327,14 +327,16 @@ span.snd{background:#14121099;color:#fff;box-shadow:none;backdrop-filter:blur(6p
 <style>
 .stills{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;background:#111}
 .stills>img{width:100%;height:100%;object-fit:cover}
-.stills .c{position:absolute;left:50%;top:50%;width:min(34%,340px);height:auto;aspect-ratio:2/3;transform:translate(-50%,-46%);box-shadow:0 18px 50px #000a;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.stills .c{position:absolute;left:50%;top:50%;width:min(34%,340px);height:auto;aspect-ratio:2/3;transform:translate(-50%,-50%);box-shadow:0 18px 50px #000a;overflow:hidden}
+.stills .c img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1);transform-origin:50% 40%;transition:transform 10s cubic-bezier(.25,.6,.25,1)}
+.on .stills .c img{transform:scale(1.22)}
 .on .stills .c{transform:translate(-50%,-50%)}
 </style>
 <section class="s" id="tiffany-stills" data-sec="Tiffany &amp; Co.">
   <div class="stills">
     <img class="zoom" src="media/s17_1.jpg" alt="Jeweler's tool setting a stone">
     <img class="zoom" src="media/s17_0.jpg" alt="Hands with tweezers on a diamond necklace">
-    <img class="c zoom" src="media/s17_2.jpg" alt="Silver gown on the Givenchy x Tiffany runway">
+    <div class="c"><img class="zoom" src="media/s17_2.jpg" alt="Silver gown on the Givenchy x Tiffany runway"></div>
   </div>
   <div class="cap">Tiffany &amp; Co. Blue Book campaign: Stills</div>
 </section>
